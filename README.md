@@ -1,6 +1,10 @@
 # Peak Climb
 
-A vertical 2D mobile climbing game.
+A vertical 2D mobile climbing game. Made with Free GPT Codex on Godot 4.8
+
+# Play in the browser
+
+[Play Peak Climb on GitHub Pages](https://tomasbodas.github.io/Peak-Climb/)
 
 ## Open
 Import project.godot in Godot 4.8 and press F5.
@@ -35,10 +39,6 @@ The timer starts with the first touch and runs during gameplay across all six le
 
 ## Victory audio
 The final summit plays a unique synthesized victory fanfare. Earlier levels use the short level-complete sound.
-
-# Play in the browser
-
-[Play Peak Climb on GitHub Pages](https://tomasbodas.github.io/Peak-Climb/)
 
 ## Updating the web build
 
