@@ -36,3 +36,13 @@ The timer starts with the first touch and runs during gameplay across all six le
 ## Victory audio
 The final summit plays a unique synthesized victory fanfare. Earlier levels use the short level-complete sound.
 
+# Play in the browser
+
+[Play Peak Climb on GitHub Pages](https://tomasbodas.github.io/Peak-Climb/)
+
+## Updating the web build
+
+1. Install the Godot 4.8 export templates using **Editor > Manage Export Templates**.
+2. Open **Project > Export**, select the **Web** preset and export to `docs/index.html`.
+3. Commit and push the updated `docs/` files to `main`. GitHub Pages publishes them automatically.
+
